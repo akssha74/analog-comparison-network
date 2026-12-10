@@ -1,0 +1,41 @@
+{
+ "images": 93217,
+ "storms": 1100,
+ "sh_images": 32460,
+ "train": {
+  "images": 62563,
+  "storms": 758,
+  "major": 2902,
+  "h12": 10550,
+  "ts": 49111
+ },
+ "blend": {
+  "images": 14124,
+  "storms": 163,
+  "major": 559,
+  "h12": 2176,
+  "ts": 11389
+ },
+ "val": {
+  "images": 16530,
+  "storms": 179,
+  "major": 922,
+  "h12": 2607,
+  "ts": 13001
+ },
+ "satellites": {
+  "Meteosat-5": 16204,
+  "GMS-5": 13065,
+  "GOES-10": 10891,
+  "Meteosat-7": 10784,
+  "GOES-12": 8046,
+  "FY-2C": 7654,
+  "MTSAT-1R": 6672,
+  "GOES-8": 6445,
+  "GOES-9": 6428,
+  "GOES-11": 3266,
+  "Meteosat-8": 2267,
+  "Meteosat-9": 1241,
+  "Meteosat-6": 254
+ }
+}

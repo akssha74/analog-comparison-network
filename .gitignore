@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+# data downloaded by experiments/data-prep and the models archive are not part of this repository
+data/
+experiments/derived/
